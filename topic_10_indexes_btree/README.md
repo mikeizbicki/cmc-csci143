@@ -2,21 +2,12 @@
 
 <img src=img/indexes-seal.jpeg width=400px />
 
-**Announcements Wed 08 April:**
+**Announcements Monday 23 Nov:**
 
 1. Upcoming homeworks:
-    1. (32 points) twitter + parallel
-    1. (32 points) twitter + indexes
-    1. (64 points) final project (non-graduating students only)
-
-1. Upcoming labs:
-    1. (8 pts) x3
-    1. No lab Friday 1 May (capstone presentations)
-
-1. Upcoming quizzes:
-    1. (16 pts) x3
-
-1. Currently 194 points possible, so about 1/3 (graduating) - 1/2 (non-graduating) of your grade remains.
+    1. (32 points) due 24 Nov - <https://github.com/mikeizbicki/twitter_postgres_parallel>
+    1. (32 points) due 08 Dec - <https://github.com/mikeizbicki/twitter_postgres_indexes>
+    1. (64 points) final project - discussed after thanksgiving
 
 ## Lecture Notes
 
