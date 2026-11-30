@@ -2,10 +2,11 @@
 
 You will create your own database-backed webpage from scratch using the Instagram architecture.
 The default project will be a Twitter clone webpage, but you are free to create any type of webpage.
+(Just let me know in advance so that I can give you an adjusted grading criteria.)
 
 **Learning Objectives:**
 1. Create a CRUD website from scratch
-    
+
    CRUD = Create Read Update Destroy (everything you might want to do to a database)
 1. Integrate knowledge from all parts of the course together
 1. Learn required new material "on your own"
@@ -13,16 +14,15 @@ The default project will be a Twitter clone webpage, but you are free to create 
 1. *If you took CS40 with me:* see how much you've grown as a programmer
 
 **Due date:**
-1. Anytime during finals week (May 12-16)
-1. You will demo it to me live (all demos over zoom)
+1. You will demo it to me live during your final exam.
 
 <img src=crud.jpg width=400px />
 
 ## Background
 
 [CS40](https://github.com/mikeizbicki/cmc-csci040) is CMC's intro programming course.
-The [final project](https://github.com/mikeizbicki/cmc-csci040/tree/2022fall/project_05) was to create a Twitter clone.
-The website used the following technologies:
+The [final project](https://github.com/mikeizbicki/cmc-csci040/tree/2022fall/project_05) is to create a Twitter clone.
+The project uses the following technologies:
 1. Python
 1. Flask
 1. HTML/CSS
@@ -39,8 +39,9 @@ The purpose of this assignment is to integrate your SQL knowledge (and docker kn
 The project is worth 64 points total.
 There are 8 required tasks, each worth 8 points.
 
-**Task 1:**
+**Task 0:**
 The project structure should follow the structure of the [flask-on-docker homework](https://github.com/mikeizbicki/cmc-csci143/tree/2024spring/topic_03_instagram_tech_stack#homework).
+
 In particular:
 1. There should be a development `docker-compose.yml` file with a web service and postgres service.
 1. There should be a production `docker-compose.yml` file with a web service, postgres service, and nginx service.
@@ -53,20 +54,19 @@ In particular:
     1. brings the containers up,
     1. and passes (i.e. turns green) only when there are no errors in this process.
 
-> **Hint:**
-> I recommend starting this project by copying your `flask-on-docker` homework directory rather than starting completely from scratch.
-> The only new requirement here is creating your own github actions test cases.
-> You can use my github actions files from any of the homeworks as an example.
-> They are located in the `.github/workflows` directory of the project.
+    > **Hint:**
+    > I recommend starting this project by copying your `flask-on-docker` homework directory rather than starting completely from scratch.
+    > The only new requirement here is creating your own github actions test cases.
+    > You can use my github actions files from any of the homeworks as an example.
+    > They are located in the `.github/workflows` directory of the project.
 
-> **Hint:**
-> I recommend you get these test cases working first.
-> Then you can rely on the continuous integration to help ensure that the code you are writing is not breaking any of your tests.
-> Good/fast developers heavily rely on test cases to ensure their code is working.
-> 
-> <img src=tests.webp width=300px />
+    > **Hint:**
+    > I recommend you get these test cases working first.
+    > Then you can rely on the continuous integration to help ensure that the code you are writing is not breaking any of your tests.
+    > Good/fast developers heavily rely on test cases to ensure their code is working.
+    > 
+    > <img src=tests.webp width=300px />
 
-**Task 2:** You must design a database.
 1. The schema file should
     1. be located in `services/postgres/schema.sql`.
     1. be loaded automatically into the database on startup
@@ -90,17 +90,19 @@ In particular:
     > You could use your `twitter_parallel` data for the debugging database,
     > and the `twitter_indexes` data for the full database.
 
-**Task 3-8:** The remaining 6 tasks each correspond to an individual route on your webpage.
+> **GRADING NOTE:**
+> There is a lot of material in this first section.
+> I will not be explicitly grading any of these "finer points",
+> and they are really all "recommendations" to help you structure the project and complete the "main tasks" (1+) efficiently.
+> If you get all the tasks below, you will get credit on this task as well.
+
+**Task 1-5:** The next 5 tasks each correspond to an individual route on your webpage taken from the CS40 project.
 
 > **Note:**
-> The requirements listed below are for the default option of making a Twitter clone.
-> If you would like to make a different type of website, let me know (well in advance), and we can work out an alternative set of requirements.
-
-> **Note:**
-> The requirements for tasks 3-7 are based off of the routes for the CS40 Twitter clone assignment.
+> The requirements for these tasks are based off of the routes for the CS40 Twitter clone assignment.
 > If you took CS40, I encourage you to try to reuse your code from that assignment.
 > You will have to make some modifications to it in order for it to work with your new database schema and the much larger test datasets.
-> 
+>
 > The following sequence of lecture recordings from CS40 provides working code for several of these routes.
 > You might find them useful to review:
 > 1. Flask intro: <https://www.youtube.com/watch?v=YdE-Rmwld5I>
@@ -155,7 +157,9 @@ In particular:
    but you will also need to store the user id of the user that created a message and the time the message was created
 1. you will only get credit for this route if the message correctly shows up on the home route after creation
 
-*Route `/search`* **(new)**
+**Task 6:**
+
+*Route `/search`*
 1. a link to this page should always be visible
 1. the user should be given an input field to enter a search query
 1. after the search query has been entered, a FTS should be performed over the messages, and the results returned in a format similar to the home (`/`) route
@@ -172,9 +176,11 @@ In particular:
         >
         > You can find a video version of this presentation [on youtube](https://www.youtube.com/watch?v=ynlCCqKM4cY).
 
-    1. **2 points extra credit**
-        1. provide spelling suggestions for misspelled words using the `pg_trgm` extension
-        1. the presentation above covers techniques for doing this
+**Task 7:**
+
+Update the `/search` route to provide spelling suggestions for misspelled words.
+1. use the `pg_trgm` extension
+1. the presentation above covers techniques for doing this
 
 **Other Notes:**
 1. Good front end styling is not required, but it might make the development experience "more fun", so it might be worth spending 20 minutes to do
@@ -187,9 +193,9 @@ In particular:
 
 ## Grading
 
-You will demo your webpage to me live instead of having a final exam.
+You will demo your webpage to me live during the final exam.
 
-In the demo:
+In the exam:
 
 1. You will have your web server already running at the start of the demo.
 1. You will tell me what port it is running on, and I will connect to the web server using my computer.
@@ -204,11 +210,16 @@ In the demo:
     1. a query with a JOIN
     1. a full text search query
 
-## Recommended timeline
+1. At various points in my exploration of the webpage, I will ask you to explain different SQL concepts on the whiteboard related to what your code does.
 
-I recommend you try to meet the following two milestones:
+    For example:
+    1. When creating a new user account: I may ask you to explain how your code is able to efficiently ensure that the user does not already exist.  This will require you to tell me about UNIQUE indexes, walk through how a btree works, and how data is physically stored on the harddrive.
+    1. When testing the `/search` route, I may ask you to explain to me how disabling autovacuum would affect the performance of the underlying GIN index.
+    1. When creating a new message, I may ask you about why you chose a normalized vs denormalized representation for messages (or vice versa) and what the tradeoffs are.
 
-1. Tasks 1, 2 complete by Monday (4 May)
-1. The `/`, `/login`, and `/logout` routes (all covered in the videos above) complete by Thursday (7 May)
-
-This will ensure that if you encounter difficulties, you will have time to ask me questions to get them resolved.
+    General advice:
+    1. There will never be "one correct answer" to any question, and many things you can talk about.
+        Part of the final exam is you demonstrating the ability to talk about the parts of the design you know/understand well
+        (and gracefully steering the discussion to those parts).
+    1. Draw lots of pictures.
+        It is always a good idea to answer a question by drawing pictures.
