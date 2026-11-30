@@ -4,6 +4,8 @@ You will create your own database-backed webpage from scratch using the Instagra
 The default project will be a Twitter clone webpage, but you are free to create any type of webpage.
 (Just let me know in advance so that I can give you an adjusted grading criteria.)
 
+<img src=crud.jpg width=400px />
+
 **Learning Objectives:**
 1. Create a CRUD website from scratch
 
@@ -15,8 +17,6 @@ The default project will be a Twitter clone webpage, but you are free to create 
 
 **Due date:**
 1. You will demo it to me live during your final exam.
-
-<img src=crud.jpg width=400px />
 
 ## Background
 
