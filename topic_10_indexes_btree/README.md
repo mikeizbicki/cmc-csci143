@@ -11,6 +11,14 @@
         1. posted at <https://github.com/mikeizbicki/cmc-csci143/tree/2026fall/final_project>
         1. We will live-code it last week of class
 
+1. Labs:
+    1. Friday 4 Dec
+    1. ~~Friday 11 Dec~~
+
+1. Quizzes:
+    1. No quiz this week
+    1. Last quiz Wed 9 Dec
+
 **Announcements Monday 30 Nov:**
 1. Matrix multiplication runtime exponent = 9/4
     1. Related:
