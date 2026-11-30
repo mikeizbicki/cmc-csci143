@@ -7,7 +7,26 @@
 1. Upcoming homeworks:
     1. (32 points) due 24 Nov - <https://github.com/mikeizbicki/twitter_postgres_parallel>
     1. (32 points) due 08 Dec - <https://github.com/mikeizbicki/twitter_postgres_indexes>
-    1. (64 points) final project - discussed after thanksgiving
+    1. (64 points) final project
+        1. posted at <https://github.com/mikeizbicki/cmc-csci143/tree/2026fall/final_project>
+        1. We will live-code it last week of class
+
+**Announcements Monday 30 Nov:**
+1. Matrix multiplication runtime exponent = 9/4
+    1. Related:
+        1. Matrix multiplication runtime was proven $O(n^{2.25 + \varepsilon})$ on the October 6 [Mathocalypse](https://scottaaronson.blog/?p=10169)
+        1. Result was "non-constructive"
+        1. Subsequently human researchers provided specific algorithms that match these bounds:
+            1. <https://arxiv.org/abs/2610.28627>
+            1. <https://eccc.weizmann.ac.il/report/2026/281/>
+        1. Algorithms are "galactic"
+    1. On 24 Nov, OpenAI announced a lower bound of $\Omega(n^2.25)$:
+        1. <https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf>
+        1. <https://news.ycombinator.com/item?id=50637220>
+        1. <https://scottaaronson.blog/?p=10379>
+    1. History of the problem:
+        1. <https://www.smbc-comics.com/comic/mathematicians>
+        1. <https://en.wikipedia.org/wiki/Matrix_multiplication_algorithm#Sub-cubic_algorithms>
 
 ## Lecture Notes
 
