@@ -250,6 +250,8 @@ This section is background info and not required for the final exam.
         1. No one would think it's weird if you used any of these dedicated FTS engines for a project
         1. People who don't know postgres might think it's weird to use postgres, but most people who know postgres would think it's smart, especially if you're already using postgres
 
+<img src=img/jedi.jpg width=400px />
+
 ### FTS in postgres
 
 1. All of the basic theory we'll discuss will apply to all other FTS solutions
