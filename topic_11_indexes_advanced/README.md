@@ -1,17 +1,4 @@
-# Topic 11: More Indexes, Full Text Search, JSON Search
-
-**Announcements (Monday 27 Apr):**
-1. No lab this week (DS Capstone Friday)
-1. No quiz Wednesday
-    1. Final quiz on the last day of class (Wed 6 May)
-    1. Expect 8 questions (half review indexes, half new)
-    1. 30 minutes of class time
-1. Next 2 classes:
-    1. Live coding for final project
-    1. I will focus on AI-assisted coding (using custom scripts I use for coding)
-    1. No need to download anything before class:
-        1. My techniques all based around the `llm` command
-        1. For best experience, you will want to have one of openrouter.ai / OpenAI / Anthropic API keys available and connected to you `llm` command
+# More Indexes, Full Text Search, JSON Search
 
 ## Lecture Notes
 
@@ -21,15 +8,21 @@
 
 More indexes references:
 
-1. ~~Hash index: <https://habr.com/ru/company/postgrespro/blog/442776/>~~
-1. GIN index: <https://habr.com/ru/company/postgrespro/blog/448746/>
-1. RUM index: <https://habr.com/ru/company/postgrespro/blog/452116/>
-1. ~~GIST Index: <https://habr.com/ru/company/postgrespro/blog/444742/>~~
-1. ~~SP-GIST Index: <https://habr.com/en/companies/postgrespro/articles/446624/>~~
-1. ~~BRIN Index: <https://habr.com/en/companies/postgrespro/articles/452900/>~~
+1. We will cover the following in class.  You are responsible for "everything".
+    1. GIN index: <https://habr.com/ru/company/postgrespro/blog/448746/>
+    1. RUM index: <https://habr.com/ru/company/postgrespro/blog/452116/>
+1. We will not cover the following in class.
+    1. You are responsible for "everything":
+        1. Hash index: <https://habr.com/ru/company/postgrespro/blog/442776/>
+        1. BRIN Index: <https://habr.com/en/companies/postgrespro/articles/452900/>
+    1. You are responsible for knowing "high level" (when to use, not how it works):
 
-~~From pgvector (<https://github.com/pgvector/pgvector>):~~
-~~1. HNSW, IVFFlat~~
+        Built-in:
+        1. GIST Index: <https://habr.com/ru/company/postgrespro/blog/444742/>
+        1. SP-GIST Index: <https://habr.com/en/companies/postgrespro/articles/446624/>
+
+        From pgvector (<https://github.com/pgvector/pgvector>):
+        1. HNSW, IVFFlat
 
 Retrieval Augmented Generation:
 1. Use text search to improve accuracy of LLM queries
@@ -38,11 +31,10 @@ Retrieval Augmented Generation:
     1. <https://www.enterprisedb.com/blog/rag-app-postgres-and-pgvector>
     1. <https://anyblockers.com/posts/building-rag-with-postgres>
 
-For your homework, you have to use GIN/RUM indexes to speed up:
+For your homework/project, you have to use GIN/RUM indexes to speed up:
 1. full text search
 1. JSONB search
 
-<!--
 ### Hash Index
 
 1. reference: <https://habr.com/ru/company/postgrespro/blog/442776/>
@@ -86,8 +78,6 @@ For your homework, you have to use GIN/RUM indexes to speed up:
    ```
    CREATE INDEX tweet_tags_idx_hash ON tweet_tag USING hash (tag);
    ```
--->
-
 ### (Some) Difficulties of Full Text Search
 
 Consider the following query that finds tweets containing the word `corona`:
