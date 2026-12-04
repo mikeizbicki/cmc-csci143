@@ -391,3 +391,7 @@ GIST Index
     1. For most applications, fast lookups are much more important than fast inserts
     1. So GIST not often used in practice for FTS
 -->
+
+## Lab
+
+See <https://github.com/mikeizbicki/lab-indexes/>
