@@ -31,9 +31,32 @@
 
     1. final project (64 points $\approx$ 15%)
 
-        Late submissions allowed Monday 21 Dec over zoom at 9am.
+        1. Late submissions allowed Monday 21 Dec over zoom at 9am.
 
-        -16 points for late submission.  (1/3 letter grade of overall class.)
+            -16 points for late submission.  (1/3 letter grade of overall class.)
+
+        1. **HINTS:**
+
+            1. strongly encourage you to use AI
+
+            1. to get the AI to 1-shot the assignment:
+                1. include good context (e.g. all code, docker config, db schema, markdown instructions; not the data)
+                1. write effective tests (`test.sh` with `itera`)
+
+                <img src=img/jedi.jpg width=400px />
+
+            1. configuring docker is the hardest part
+
+                1. still generally done by hand, with AI as "efficient google"
+
+                    <img src=img/code.jpg width=400px />
+
+                1. most major companies do not allow agents (or even humans!) direct access to production databases / docker configs
+
+                1. AI companies get "bit" by docker config:
+                    1. <https://status.deepseek.com/>
+                    1. <https://nsfocusglobal.com/the-undercurrent-behind-the-rise-of-deepseek-ddos-attacks-in-the-global-ai-technology-game/>
+                    1. <https://www.wiz.io/blog/wiz-research-uncovers-exposed-deepseek-database-leak>
 
     1. final exam (64 points $\approx$ 15%)
 
