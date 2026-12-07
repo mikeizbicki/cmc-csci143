@@ -1,5 +1,46 @@
 # More Indexes, Full Text Search, JSON Search
 
+**Announcements: 7 Dec 2026:**
+
+1. Everything graded in canvas
+
+    Lab:
+
+    1. Lots of people said:
+
+        ```
+        SELECT name FROM accounts WHERE name ILIKE '%Management';
+        CREATE INDEX idx_accounts_name_trgm ON accounts USING gin (name gin_trgm_ops);
+        ```
+
+        GIN is much slower than BTREE here:
+        1. only supports bitmap scan
+        1. `gin_trgm_ops` is specifically designed for Chinese or Latin-alphabet-with-typos
+
+        You should always use a BTREE if possible.
+
+1. Upcoming grades:
+    1. No lab
+    1. Quiz (8 points)
+
+        1. Two practice quizzes available with answer key in this folder.
+
+    1. twitter postrgres indexes hw (32 points)
+
+    Total (no final project/exam): 302
+
+    1. final project (64 points $\approx$ 15%)
+
+        Late submissions allowed Monday 21 Dec over zoom at 9am.
+
+        -16 points for late submission.  (1/3 letter grade of overall class.)
+
+    1. final exam (64 points $\approx$ 15%)
+
+    Total (with final project/exam): 430
+
+    Extra credit due by Monday 21 Dec at 9am.
+
 ## Lecture Notes
 
 <img src=img/index-all-the-things-meme.jpg width=400px />
