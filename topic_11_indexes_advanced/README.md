@@ -37,26 +37,63 @@
 
         1. **HINTS:**
 
-            1. strongly encourage you to use AI
-
-            1. to get the AI to 1-shot the assignment:
-                1. include good context (e.g. all code, docker config, db schema, markdown instructions; not the data)
-                1. write effective tests (`test.sh` with `itera`)
-
-                <img src=img/jedi.jpg width=400px />
+            1. strongly encourage you to:
+                1. use AI
+                1. use git effectively
 
             1. configuring docker is the hardest part
+
+                1. most major companies do not allow agents (or even humans!) direct access to production databases / docker configs
+
+                    <img src=img/prod-db.jpg width=400px />
+
+                1. bad docker config is a common security issue
+
+                    1. <https://www.wiz.io/blog/wiz-research-uncovers-exposed-deepseek-database-leak>
 
                 1. still generally done by hand, with AI as "efficient google"
 
                     <img src=img/code.jpg width=400px />
 
-                1. most major companies do not allow agents (or even humans!) direct access to production databases / docker configs
+                1. for assignment: manually copy the `pg_normalized_batch` config from `twitter_postgres_indexes` to `flask-on-docker`
 
-                1. AI companies get "bit" by docker config:
-                    1. <https://status.deepseek.com/>
-                    1. <https://nsfocusglobal.com/the-undercurrent-behind-the-rise-of-deepseek-ddos-attacks-in-the-global-ai-technology-game/>
-                    1. <https://www.wiz.io/blog/wiz-research-uncovers-exposed-deepseek-database-leak>
+            1. to get the AI to 1-shot the assignment:
+                1. include good context (e.g. all code, docker config, db schema, markdown instructions; not the data)
+                1. write effective tests (`test.sh` with `itera`)
+
+                    ```
+                    #! /bin/bash
+
+                    # set -e: whenever a line errors, the whole script errors
+                    # set -x: print each line before running it
+                    # these settings are commonly used in test scripts
+                    set -ex
+
+                    # flake8 will catch any typos/obviously bad code from models
+                    flake8 services/web
+
+                    # curl fails whenever the url fails,
+                    # so these assert that the db connections all happen correctly
+                    # and we get no `TypeError`/etc from within python.
+                    curl http://localhost:PORT/
+                    curl http://localhost:PORT/search
+                    curl 'http://localhost:PORT/search?query=test'
+                    curl 'http://localhost:PORT/search?query=hello%20world'
+                    # RECALL:
+                    # ? is a glob character,
+                    # so I put the queries that use it inside quotes
+                    # to prevent glob expansion
+
+                    # If you want more robust tests
+                    # (e.g. tracking a logged in user accross multiple pages),
+                    # ask deepseek and it will generate them for you.
+                    # But it's good to make sure you understand what they are doing.
+                    # Even if you don't read/understand the code,
+                    # you should read/understand the tests.
+                    # The tests are your "contract" about what the models will actually build.
+                    ```
+
+                    <img src=img/jedi.jpg width=400px />
 
     1. final exam (64 points $\approx$ 15%)
 
