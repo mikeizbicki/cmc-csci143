@@ -58,6 +58,14 @@
                 1. for assignment: manually copy the `pg_normalized_batch` config from `twitter_postgres_indexes` to `flask-on-docker`
 
             1. to get the AI to 1-shot the assignment:
+                1. manually make db schema changes before callin AI
+
+                    currently no way to store passwords for users
+
+                    avoid ALTER TABLE command (will rewrite entire table => slow)
+
+                    create a new table
+
                 1. include good context (e.g. all code, docker config, db schema, markdown instructions; not the data)
                 1. write effective tests (`test.sh` with `itera`)
 
