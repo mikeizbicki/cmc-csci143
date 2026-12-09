@@ -6,6 +6,10 @@ Oral, 1 on 1 exam in my office at the scheduled time.
 1. Goal is to prepare you for interview situations
 1. Combination of a SQL interview and System Design interview
 
+I will grade your final project first.
+1. You will tell me what port on the lambda server it is available at.
+1. I will connect to that port on my own device and run through my tests.
+
 I will ask two SQL questions based on your final project.
 1. Examples:
     1. How did you check if the user's password was correct?
