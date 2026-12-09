@@ -225,11 +225,11 @@ Create index(es) so that the following query can use an index only scan, avoid a
 Do not create any unneeded indexes; if no new indexes are needed, say so.
 
 \begin{lstlisting}
-SELECT username
-FROM users
-WHERE id_users >= :start_id
-  AND id_users <  :end_id
-ORDER BY id_users ASC
+SELECT in_reply_to_user_id, count(*)
+FROM tweets
+WHERE id_users = :id_users
+GROUP BY in_reply_to_user_id
+ORDER BY in_reply_to_user_id
 LIMIT 10;
 \end{lstlisting}
 }
