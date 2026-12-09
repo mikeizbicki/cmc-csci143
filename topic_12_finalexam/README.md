@@ -1,5 +1,7 @@
 # Last Day
 
+<img src=img/brace.jpg width=300px />
+
 ## Final Exam
 
 Oral, 1 on 1 exam in my office at the scheduled time.
