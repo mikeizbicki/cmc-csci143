@@ -40,7 +40,7 @@ so you should be able to finish this task in under 8 hours.
 
 **Watching (fiction):**
 
-1. (1 point) *War Games*, available on [youtube](https://www.youtube.com/watch?v=HNLQ-O-Qx3Y) or [Amazon Prime](https://www.amazon.com/Wargames-Matthew-Broderick/dp/B083FY4CDG/).
+1. (1 point) *WarGames*, available on [youtube](https://www.youtube.com/watch?v=R3yeUu9L9wM) or [Amazon Prime](https://www.amazon.com/gp/video/detail/B0H8KST97R).
    This is a classic hacker movie and was quite realistic for what hacking looked like when the movie was released (1983).
    The hacking technique [war dialing](https://en.wikipedia.org/wiki/Wardialing) was introduced by this movie.
 
@@ -79,7 +79,7 @@ so you should be able to finish this task in under 8 hours.
     1. Peter Seibel's *Coders at Work: Reflections on the Craft of Programming*.
        Seibel interviews many famous hackers about their coding setups and their philosophy of coding.
 
-    1. [Antipoligraph.org's *The Lie Behind the Lie Detector*](
+    1. [Antipolygraph.org's *The Lie Behind the Lie Detector*](
 https://antipolygraph.org/pubs.shtml)
         This book describes why the lie detector tests used for granting security clearances are flawed, and strategies for beating the test if you have to take it.
 
